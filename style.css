@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #3d0f8c;
+}
+
+.page {
+  padding: 24px;
+}
+
+.title-bar h1 {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1.8rem;
+  margin: 0 0 20px 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr 1.1fr 1.1fr;
+  grid-template-rows: repeat(5, 140px);
+  gap: 6px;
+  grid-template-areas:
+    "lorem      culpa   officia officia"
+    "lorem      mollit  mollit  fugiat"
+    "exercit    magna   laboris fugiat"
+    "ullamco    ullamco laboris consect"
+    "pariatur   dolore  dolore  excepteur";
+}
+
+.cell {
+  background-color: #ffffff;
+  color: #3d0f8c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  text-align: center;
+  padding: 8px;
+}
+
+.lorem       { grid-area: lorem; }
+.culpa       { grid-area: culpa; }
+.officia     { grid-area: officia; }
+.mollit      { grid-area: mollit; }
+.fugiat      { grid-area: fugiat; }
+.exercitation{ grid-area: exercit; }
+.magna       { grid-area: magna; }
+.laboris     { grid-area: laboris; }
+.ullamco     { grid-area: ullamco; }
+.consectetur { grid-area: consect; }
+.pariatur    { grid-area: pariatur; }
+.dolore      { grid-area: dolore; }
+.excepteur   { grid-area: excepteur; }
